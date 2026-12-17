@@ -1,0 +1,15 @@
+# 非稼働の書式説明。自動読込・初期コピーの対象外。
+# 商品/価格の承認後に必要な値を正設定catalog.ymlへ追記する。
+schema-version: 1
+products:
+  example_only:
+    enabled: false
+    name: 承認済みの商品名
+    provider: material # カスタム品は公開APIで登録したprovider名
+    item-id: APPROVED_MATERIAL_OR_FORMAL_ID
+    quantity: APPROVED_POSITIVE_INTEGER
+    price-yen: APPROVED_POSITIVE_INTEGER
+    permission: domexchange.product.approved_id
+    daily-limit: APPROVED_POSITIVE_INTEGER_OR_unlimited
+    stock-mode: finite # またはunlimited。この場合initial-stockを省略する
+    initial-stock: APPROVED_POSITIVE_INTEGER

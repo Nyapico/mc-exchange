@@ -1,0 +1,22 @@
+name: DomExchange
+version: 1.0.0
+main: net.domcraft.exchange.DomExchangePlugin
+api-version: '1.21.8'
+softdepend: [Vault, MySqlPlayerBridge]
+commands:
+  exchange:
+    description: 交換所を開く（未確定取引の確認は /exchange claim）
+    permission: domexchange.use
+  exchangeadmin:
+    description: 交換所の設定を検証・確認・反映する
+permissions:
+  domexchange.use:
+    default: true
+  domexchange.admin.validate:
+    default: op
+  domexchange.admin.preview:
+    default: op
+  domexchange.admin.reload:
+    default: op
+  domexchange.admin.audit:
+    default: op
